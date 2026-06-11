@@ -1,13 +1,13 @@
 # miniguia-estudos-notebooklm-juros
 # Caderno Temático: Educação Financeira com NotebookLM 💰
 
-Este repositório contém o projeto final do desafio da DIO, explorando o uso do **NotebookLM** da Google como ferramenta de aprendizado ativo. O tema escolhido para este caderno é a introdução à educação financeira, com foco em juros compostos e reserva de emergência.
+Este repositório contém o projeto final do desafio da DIO, explorando o uso do NotebookLM da Google como ferramenta de aprendizado ativo. O tema escolhido para este caderno é a introdução à educação financeira, com foco em juros compostos e reserva de emergência.
 
 ---
 
 ## 🎯 Contexto e Objetivos
 
-O objetivo deste caderno é desmistificar conceitos financeiros básicos e criar um guia prático para quem deseja começar a organizar as próprias finanças. Utilizei o NotebookLM para sintetizar leituras densas e extrair planos de ação práticos.
+O objetivo deste projeto é desmistificar conceitos financeiros básicos e criar um guia prático para quem deseja começar a organizar as próprias finanças. Utilizei o NotebookLM para sintetizar leituras densas e extrair planos de ação práticos.
 
 **Objetivos de Estudo:**
 * Entender o funcionamento matemático e prático dos Juros Compostos.
@@ -20,11 +20,11 @@ O objetivo deste caderno é desmistificar conceitos financeiros básicos e criar
 
 Para alimentar o NotebookLM com informações precisas e evitar alucinações da IA, utilizei as seguintes fontes abertas:
 
-1. **[Nome do Artigo/Livro 1]** - Breve descrição do que se trata (Ex: Artigo do blog do Tesouro Direto sobre renda fixa). *(Link da fonte)*
-2. **[Nome do Documento 2]** - Breve descrição (Ex: Cartilha CVM de Matemática Financeira Básica). *(Link da fonte)*
-3. **[Nome do Artigo 3]** - Breve descrição (Ex: Guia de Reserva de Emergência da B3). *(Link da fonte)*
-4. *(Opcional)* **[Fonte 4]** - *(Link da fonte)*
-5. *(Opcional)* **[Fonte 5]** - *(Link da fonte)*
+1. **[Artigo: Como funciona o Tesouro Reserva e como ele é útil em caso de emergências?]** - Artigo do blog O Especialista, que explica como funciona o Tesouro Reserva, título do Tesouro Direto com aplicação acessível. *(https://oespecialista.safra.com.br/como-funciona-o-tesouro-reserva/)*
+2. **[Artigo: Reserva de emergência: o que é e como criar uma em 2 passos]** - Guia do blog EXPERT xp que explica sobre o que é e como criar uma reserva Emergencial. *(https://conteudos.xpi.com.br/aprenda-a-investir/relatorios/reserva-de-emergencia/)*
+3. **[Artigo: Juros compostos: descubra o poder do tempo no seu dinheiro]** - Artigo do blog InfoMoney que explica sobre juros compostos. *(https://www.infomoney.com.br/minhas-financas/juros-compostos-descubra-o-poder-do-tempo-no-seu-dinheiro/)*
+4. **[Vídeo: RESERVA DE EMERGÊNCIA: ONDE GUARDAR ESSE DINHEIRO?]** - Vídeo da Nath Finanças que explica onde guardar Reserva Emergencial *(https://www.youtube.com/watch?v=o3_U-nzRW1c)*
+5. **[Vídeo: A VERDADE! Por que ninguém NUNCA consegue GUARDAR DINHEIRO!]** - Vídeo do canal Econoweek que eplica sobre como guardar dinheiro. *(https://www.youtube.com/watch?v=LhjTA1FDF7I)*
 
 ---
 
@@ -49,17 +49,20 @@ Durante o estudo, testei diferentes formas de interagir com o NotebookLM. Abaixo
 ### 1. Resumos Estruturados
 
 **O Poder dos Juros Compostos:**
-[Escreva aqui um resumo de 1 ou 2 parágrafos gerado pela sua interação com o NotebookLM sobre como os juros sobre juros multiplicam o patrimônio].
+Os juros compostos multiplicam o património através da capitalização contínua, um mecanismo em que o rendimento gerado em cada período é somado ao capital inicial, passando a nova taxa de juros a incidir sobre esse montante cada vez maior. Este reinvestimento automático faz com que a base de cálculo aumente constantemente, resultando num crescimento exponencial da sua riqueza. Embora no início a evolução pareça mais lenta e dependente do dinheiro que investe mensalmente do próprio bolso, ao longo do tempo os juros ganham uma força extraordinária, fazendo com que o seu dinheiro "trabalhe sozinho" de forma consistente para gerar ainda mais rendimentos.
+Precisamente por causa deste efeito multiplicador, que Albert Einstein teria chamado de "a oitava maravilha do mundo", o seu maior aliado para multiplicar o património é o tempo. Investir mais cedo, mesmo com valores menores, pode gerar um património final igual ou superior ao de alguém que começou dez anos mais tarde e precisou de investir o triplo do dinheiro. No longo prazo, a verdadeira vantagem revela-se: a maior parte do seu montante acumulado passa a ser composta apenas pelos próprios juros acumulados, acelerando a criação de riqueza e minimizando o seu esforço financeiro.
 
 **A Importância da Reserva de Emergência:**
-[Escreva aqui o resumo sobre o que é a reserva (ex: 6 meses do seu custo de vida) e a importância de mantê-la em investimentos de alta liquidez].
+A reserva de emergência é um "colchão financeiro" destinado a cobrir imprevistos e necessidades futuras, como a perda de um emprego, problemas de saúde urgentes ou reparos inesperados, evitando que você precise recorrer a empréstimos e acabe se endividando. O valor ideal para compor essa reserva baseia-se no seu custo de vida mensal (apenas as despesas essenciais) e varia de acordo com a estabilidade da sua renda: especialistas recomendam poupar o equivalente a 3 a 6 meses do custo de vida para trabalhadores assalariados, e entre 6 a 12 meses para profissionais autônomos, freelancers ou empresários, que possuem maior instabilidade. Por exemplo, se os seus gastos fixos mensais somam R$ 1.000, o ideal é que a sua reserva tenha, no mínimo, R$ 3.000 guardados.
+A importância de manter esse dinheiro em investimentos de **alta liquidez** (especificamente liquidez diária) e de **baixo risco** está diretamente ligada à imprevisibilidade das emergências. Liquidez diária significa que o investimento pode ser resgatado a qualquer momento e o dinheiro cairá na sua conta de forma imediata (no mesmo dia ou no próximo dia útil), sem burocracia.
+Além do acesso rápido, o baixo risco é inegociável porque o seu capital não pode sofrer perdas devido a oscilações do mercado financeiro. Ao enfrentar uma urgência, você precisa ter certeza de que o valor depositado estará lá de forma integral. Sendo assim, o foco da reserva de emergência não é o enriquecimento ou a alta rentabilidade, mas sim a segurança e a proteção contra a perda do poder de compra gerada pela inflação. Por isso, os produtos mais indicados são os conservadores de renda fixa, como o Tesouro Selic e os CDBs com liquidez diária que rendem, pelo menos, 100% do CDI.
 
 ### 2. Glossário de Conceitos
 
-* **Liquidez:** [Definição baseada nos seus estudos do NotebookLM. Ex: A velocidade com que você consegue transformar um investimento em dinheiro na sua conta].
-* **CDI:** [Definição do conceito].
-* **Taxa Selic:** [Definição do conceito].
-* **Rentabilidade Real:** [Definição do conceito].
+* **Liquidez:** é a capacidade, a facilidade e a velocidade com que um ativo ou investimento pode ser convertido em dinheiro vivo na sua conta, a um valor justo e sem perdas significativas do seu valor original. Quando se fala em "liquidez diária", por exemplo, significa que o resgate do dinheiro investido pode ser solicitado a qualquer momento e o valor será disponibilizado de forma imediata.
+* **CDI:** a sigla significa Certificado de Depósito Interbancário. É uma taxa que norteia os empréstimos realizados diariamente entre os próprios bancos e que caminha sempre muito próxima à Taxa Selic. O CDI é amplamente utilizado como o índice de referência para medir a rentabilidade de investimentos de renda fixa, como os CDBs.
+* **Taxa Selic:**  é a taxa básica de juros da economia brasileira. Ela serve como principal referência para os juros no país e afeta diretamente os rendimentos de diversos produtos financeiros, como o título público Tesouro Selic, que acompanha o seu valor diariamente.
+* **Rentabilidade Real:** a rentabilidade, de forma geral, é o retorno ou a remuneração esperada de um investimento. Embora as fontes não tragam uma definição exata de dicionário para o termo "real", elas indicam que é fundamental compreender a diferença entre a rentabilidade real e a nominal. O rendimento real é aquele que sobra após descontar fatores que corroem o dinheiro com o tempo, como a inflação e as taxas de administração, indicando se o seu poder de compra foi efetivamente protegido ou se houve perda
 
 ### 3. Prompts Reutilizáveis para Revisão
 
